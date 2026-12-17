@@ -1,0 +1,10 @@
+{
+  "id": "rarityrecolor",
+  "version": "0.0.1",
+  "apiVersion": 3,
+  "gameVersion": ">=0.31.0",
+  "assemblies": [
+    "RarityRecolor.dll"
+  ],
+  "entry": "RarityRecolor.RarityMod"
+}

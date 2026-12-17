@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- RarityRecolor: colours an item's icon border by its maker and grade. Compiled against the Meitou.References package, never copied. -->
+
+  <PropertyGroup>
+    <AssemblyName>RarityRecolor</AssemblyName>
+    <RootNamespace>RarityRecolor</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Meitou.References" Version="$(MeitouVersion)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="meitou.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="RarityRecolor.mod" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
